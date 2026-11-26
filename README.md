@@ -67,7 +67,7 @@ JSS Academy of Technical Education, Bangalore (2023–2027)
 ## 🏆 Achievements
 
 * 🥇 Top 5 Finalist – Pragyan 2025 Ideathon
-* 💯 Solved 200+ LeetCode Problems
+* 💯 Solved 250+ LeetCode Problems
 * ☁️ AWS Cloud Practitioner Essentials Certified
 
 ---
